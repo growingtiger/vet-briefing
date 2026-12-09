@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-09",
+  "latest": "2026-12-10",
   "dates": [
     {
       "date": "2026-10-08",
@@ -517,6 +517,12 @@
     },
     {
       "date": "2026-12-09",
+      "cards": 5,
+      "story": true,
+      "en": true
+    },
+    {
+      "date": "2026-12-10",
       "cards": 5,
       "story": true,
       "en": true
