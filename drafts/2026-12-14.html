@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>블로그 초안 2026-12-14</title>
+<style>
+  :root { --ink:#22303b; --soft:#5b6b76; --accent:#0e7490; --line:#dde4e7; --bg:#fafaf8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#d9e2e8; --soft:#8fa1ac; --accent:#4cc4dd; --line:#26333d; --bg:#10171d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.8;
+    font-family:"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
+  .meta { font-size:0.85rem; color:var(--soft); border:1px solid var(--line);
+    border-radius:10px; padding:0.8rem 1rem; margin-bottom:1.2rem; }
+  .btns { display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:1.6rem; }
+  button { font:inherit; font-size:0.9rem; font-weight:600; color:#fff;
+    background:var(--accent); border:none; border-radius:8px;
+    padding:0.6rem 1.1rem; cursor:pointer; }
+  button.secondary { color:var(--accent); background:transparent;
+    border:1.5px solid var(--accent); }
+  h1 { font-size:1.5rem; line-height:1.4; }
+  article h3 { font-size:1.1rem; margin-top:2em; }
+  article p { margin:1em 0; }
+  article blockquote { margin:1.4em 0; padding:0.2em 1em; border-left:3px solid var(--accent); color:var(--soft); }
+  article img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:8px; }
+  article table { border-collapse:collapse; width:100%; margin:1.2em 0; font-size:0.92em; }
+  article th, article td { border:1px solid var(--line); padding:0.5em 0.7em; text-align:left; }
+  article th { background:rgba(14,116,144,0.08); }
+  hr { border:none; border-top:1px solid var(--line); margin:2rem 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta">
+    블로그 글 초안 · 2026-12-14 · 카테고리 제안: 가슴 뛰는 신장·중환자·투석<br>
+    검토 후 수정할 부분이 있으면 편하게 고쳐서 올려주세요.<br>
+    그림이 붙여넣기에 포함되지 않으면, 그림을 길게 눌러(또는 우클릭) 저장한 뒤 에디터에서 삽입해 주세요.
+  </div>
+  <div class="btns">
+    <button id="copyTitle" type="button">제목 복사</button>
+    <button id="copyBody" class="secondary" type="button">본문 복사 (서식 유지)</button>
+  </div>
+  <h1 id="title">핍뇨로 입원한 강아지에게 ampicillin을 평소 용량대로 주면 — 질소혈증 없는 개의 7분의 1에 그친 15마리의 청소율</h1>
+  <hr>
+  <article id="body">
+<p>안녕하세요. 신장질환과 혈액투석, 응급중환자 진료를 하는 수의사 안운찬입니다.</p><p>두 달쯤 전에 투석을 하면 항생제도 같이 빠지느냐는 질문을 다룬 적이 있습니다. 소변이 거의 나오지 않는 급성신손상(AKI) 개 9마리에서, 한 번의 투석으로 ampicillin 농도가 중앙값 75.6% 떨어졌다는 연구였습니다.</p><p>그 글을 쓰면서 마음에 걸린 숫자가 하나 있었습니다. 투석 직후에도 9마리 모두 ampicillin 농도가 목표치 위에 있었다는 점입니다. 투석이 4분의 3을 걷어냈는데도 충분했다면, 투석 전 농도가 애초에 꽤 높았다는 뜻이기 때문입니다.</p><p>같은 연구진이 이번에는 그 앞쪽, 투석 전의 이야기를 내놓았습니다. 오늘은 이 논문을 바탕으로 신장이 멈춘 환자의 항생제 용량을 정리해 보려 합니다.</p><h3>자주 받는 질문</h3><blockquote>"신장이 안 좋은데, 항생제는 평소처럼 줘도 괜찮은가요."</blockquote><p>보호자께서도 물으시고, 응급실에서 같이 일하는 수의사 선생님들도 자주 묻는 질문입니다.</p><p>ampicillin 같은 페니실린 계열은 신장에 독성이 거의 없는 항생제로 분류됩니다. 치료 용량과 독성 용량 사이의 간격이 넓습니다. 그래서 aminoglycoside처럼 신독성이 분명한 약과 달리, 신장 수치가 높아도 용량을 손대지 않고 넘어가기 쉽습니다.</p><p>하지만 신장에 독성이 없다는 것과 신장이 멈춰도 그대로 줘도 된다는 것은 다른 이야기입니다. ampicillin은 대부분 신장으로 배설되는 약입니다. 나가는 길이 막히면 몸 안에 쌓입니다.</p><h3>프랑스 VetAgro Sup의 약동학 연구</h3><p>프랑스 VetAgro Sup 응급중환자과 연구진은 2024년 2월부터 2025년 12월까지, 감염이 원인이거나 원인으로 의심되는 핍뇨성 AKI 개 15마리를 전향적으로 모았습니다. 렙토스피라증처럼 감염이 신손상을 일으키는 경우를 떠올리시면 됩니다. 다만 초록에는 원인 질환별 마릿수가 나와 있지 않습니다.</p><p>이 개들에게 ampicillin-sulbactam(2:1 복합제)을 ampicillin 기준 22 mg/kg, 8시간 간격으로 정맥 투여하고 16시간 동안 혈장 ampicillin 농도를 쟀습니다. 같은 날 혈장 크레아티닌도 측정했습니다.</p><p>그리고 AKI가 없는 비질소혈증 개 20마리의 자료와 합쳐 모집단 약동학 모델을 만들었습니다. 결과는 아래와 같습니다.</p><ul><li><b>청소율</b> — 핍뇨성 AKI 개의 ampicillin 청소율 중앙값은 31.4 mL/kg/h(사분위 범위 22.0~40.4)였습니다. 비질소혈증 개는 212.4 mL/kg/h(167.7~320.3)였습니다. 7분의 1 수준입니다.</li><li><b>반감기</b> — 핍뇨성 AKI 개의 소실 반감기 중앙값은 13.5시간(8.7~15.9)이었습니다. 8시간마다 주는 약의 반감기가 13시간을 넘은 것입니다.</li><li><b>청소율을 설명한 요인</b> — 모델에 들어간 공변량은 같은 날 측정한 혈장 크레아티닌 하나뿐이었습니다.</li><li><b>실제 농도</b> — 표준 용량에서 ampicillin 농도는 투여 간격 내내 8 µg/mL 위에 머물렀습니다.</li></ul><img src="https://vet-briefing.vercel.app/drafts/img/2026-12-14-oaki-ampicillin.png" alt="질소혈증 없는 개 20마리와 핍뇨성 AKI 개 15마리의 ampicillin 청소율 중앙값을 비교한 가로 막대그림. 212.4 대 31.4 mL/kg/h"><p>저자들은 표준 용량이 핍뇨성 AKI 개에서 독성 가능성이 있는 노출로 이어진다고 결론지었습니다. 다만 이 개들에게 실제로 어떤 부작용이 나타났는지는 초록에서 다루지 않았습니다.</p><h3>시뮬레이션이 제시한 용량</h3><p>연구진은 이어서 Monte Carlo 시뮬레이션으로 더 낮은 용량을 시험했습니다. ampicillin 10 mg/kg을 24시간 간격으로 정맥 투여하는 방식입니다.</p><p>이 용량에서도 유리(비결합) 농도가 투여 간격 내내 최소 억제 농도(MIC) 0.25 µg/mL 위로 유지되었고, 축적은 적었습니다. 저자들은 감수성 균이 대상이라면 이 용량으로 목표를 달성하면서 과도한 노출을 줄일 수 있을 것이라고 정리했습니다.</p><p>이 부분은 조심해서 읽어야 합니다.</p><p>10 mg/kg 24시간 간격은 개에게 실제로 투여해 확인한 용량이 아니라 모델로 계산한 결과입니다. 그리고 기준으로 삼은 MIC 0.25 µg/mL는 감수성이 좋은 균을 전제로 한 값입니다. 그보다 MIC가 높은 균이라면 같은 결론을 그대로 옮길 수 없습니다.</p><p>15마리라는 숫자도 작습니다. 핍뇨의 정도, 수액량, 체액 저류 여부에 따라 약이 퍼지는 부피는 환자마다 달라집니다.</p><h3>합의문과 리뷰의 권고</h3><p>기존 권고와 나란히 놓아 보면 이번 결과가 어디쯤에 있는지 보입니다.</p><p>2023년 ACVIM 개 렙토스피라증 합의문은 구토 등으로 doxycycline을 먹일 수 없는 개에게 ampicillin 20~30 mg/kg을 6~8시간 간격으로 정맥 투여하도록 권고합니다. 그리고 IRIS AKI 4등급 이상(혈청 크레아티닌 5 mg/dL 초과)인 개에서는 페니실린 계열의 투여 간격을 두 배로 늘리도록 했습니다. 이 항목에는 투표에 참여한 위원 11명 중 10명이 동의했습니다.</p><p>2022년 이탈리아 연구진의 리뷰는 크레아티닌 4 mg/dL을 넘는 심한 질소혈증 개에서 ampicillin 22 mg/kg 1회 투여 뒤 청소가 느려지고 혈장 농도가 높아진다는 보고를 소개하며, 투여 간격을 늘리는 방법을 제시했습니다.</p><table><tr><th>근거</th><th>ampicillin 용량</th><th>하루 총량(계산)</th></tr><tr><td>표준 용량(이번 연구의 투여 방식)</td><td>22 mg/kg, 8시간 간격</td><td>66 mg/kg</td></tr><tr><td>ACVIM 렙토스피라증 합의문(2023), AKI 4등급 이상</td><td>표준 간격의 두 배(22 mg/kg이면 16시간 간격)</td><td>33 mg/kg</td></tr><tr><td>André 등(2026) 시뮬레이션</td><td>10 mg/kg, 24시간 간격</td><td>10 mg/kg</td></tr></table><p>하루 총량은 각 권고를 22 mg/kg 기준으로 단순 계산한 값입니다. 합의문의 조정은 하루 총량을 절반으로 줄이는 셈이고, 이번 시뮬레이션은 그보다 훨씬 더 줄인 용량입니다.</p><p>둘 중 어느 쪽이 맞다고 말하기는 아직 이릅니다. 합의문은 IRIS AKI 4등급이라는 문턱을 두었고, 이번 연구는 핍뇨가 있는 개만 모았습니다. 대상도, 근거의 형태도 다릅니다.</p><h3>투석과 회복이 바꾸는 것</h3><p>이번 연구에서 청소율을 설명한 요인이 그날의 크레아티닌이었다는 점은 실제 진료에서 중요합니다. 크레아티닌은 며칠 사이에도 크게 움직입니다.</p><p>투석을 시작하면 투석 시간 동안 약이 빠르게 빠져나갑니다. 신장이 회복되어 소변이 다시 나오기 시작하면 신장으로 배설되는 양도 늘어납니다. 입원 첫날 줄여 놓은 용량이 사흘째에도 맞는 용량이라는 보장은 없습니다. 그래서 처음 정한 용량을 투석 일정과 소변량이 바뀔 때마다 다시 보셔야 합니다.</p><p>두 달 전 글의 9마리 연구와 이번 15마리 연구를 함께 놓으면 한 가지 그림이 됩니다. 핍뇨 상태에서는 표준 용량의 ampicillin이 쌓여 농도가 높아지고, 투석이 그중 상당 부분을 걷어내지만 그래도 목표치 위에 남아 있었습니다.</p><p>그렇다면 투석 일정, 소변량, 그날의 크레아티닌을 함께 보며 용량과 간격을 정하는 것이 자연스러운 방향입니다. 다만 투석을 하는 환자에서 얼마나 줄이고 언제 추가로 줄지는 아직 정해진 답이 없습니다. 다른 항생제는 따로 연구돼 있습니다. meropenem의 경우 국내 연구진이 건강한 비글에서 투석 뒤 추가 투여가 필요할 수 있다고 보고한 적이 있습니다. 약마다 따로 따져야 합니다.</p><h3>보호자께 드리는 말씀</h3><p>입원 중에 항생제 용량이 줄었다거나 주는 간격이 길어졌다는 설명을 들으시면, 치료를 덜 하는 것이 아닌지 걱정되실 수 있습니다.</p><p>신장이 약을 내보내지 못하는 동안에는 같은 양을 줘도 몸 안의 농도가 훨씬 높게 유지됩니다. 용량을 줄이는 것은 효과를 포기하는 것이 아니라, 필요한 만큼만 남기려는 조정입니다. 반대로 신장이 회복되면 다시 늘릴 수도 있습니다.</p><h3>마치며</h3><p>항생제 용량은 중환자 진료에서 가장 쉽게 관성으로 처리되는 부분 가운데 하나입니다. 처방 프로그램에 늘 쓰던 숫자가 들어 있고, 바쁜 응급 상황에서는 그 숫자를 그대로 따라가기 쉽습니다.</p><p>이번 연구는 15마리의 작은 연구이고, 권고 용량은 시뮬레이션 값입니다. 그래도 핍뇨 환자에게 늘 쓰던 숫자를 그대로 넣기 전에, 이 약이 어디로 나가는지 한 번 더 생각하게 만드는 데이터라고 생각합니다.</p><p>읽어주셔서 감사합니다.</p><p>신장과 투석을 공부하는 수의사<br>안운찬 드림</p><h3>참고 문헌</h3><ul><li>André A, Ferran A, Espana B, Nectoux A, Pouzot-Nevoret C, Kohlhauer M, Kim MW. Population pharmacokinetic modeling shows markedly reduced ampicillin clearance in dogs with oliguric acute kidney injury given ampicillin-sulbactam. American Journal of Veterinary Research. 2026:1-11. doi:10.2460/ajvr.26.09.0400</li><li>André A, Espana B, Nectoux A, Pouzot-Nevoret C, Kim MW. Intermittent low-efficiency hemodiafiltration causes a marked decrease in ampicillin and sulbactam plasma concentration in dogs with oliguric acute kidney injury. Research in Veterinary Science. 2026;212:106430.</li><li>Sykes JE, Francey T, Schuller S, Stoddard RA, Cowgill LD, Moore GE. Updated ACVIM consensus statement on leptospirosis in dogs. Journal of Veterinary Internal Medicine. 2023;37(6):1966-1982.</li><li>De Santis F, Boari A, Dondi F, Crisi PE. Drug-dosing adjustment in dogs and cats with chronic kidney disease. Animals (Basel). 2022;12(3):262.</li><li>Byun SY, Jeong JW, Choi JH, et al. Pharmacokinetic study of meropenem in healthy beagle dogs receiving intermittent hemodialysis. Journal of Veterinary Pharmacology and Therapeutics. 2016;39(6):560-565.</li></ul>
+<p><b>개인 홈페이지</b><br><a href="https://www.ahnwoonchan.com/">https://www.ahnwoonchan.com/</a></p>
+<p>※ 이 글은 동물의 신장질환과 혈액투석에 관한 일반적인 정보를 전달하기 위한 글입니다. 개별 환자의 치료 필요성과 예후는 검사 결과와 전신 상태를 종합하여 담당 수의사와 상담해 판단해야 합니다.</p>
+  </article>
+</div>
+<script>
+function flash(btn, label) {
+  var old = btn.textContent;
+  btn.textContent = label;
+  setTimeout(function () { btn.textContent = old; }, 1500);
+}
+document.getElementById("copyTitle").addEventListener("click", function () {
+  var t = document.getElementById("title").textContent;
+  navigator.clipboard.writeText(t).then(flash(this, "복사되었습니다"));
+});
+document.getElementById("copyBody").addEventListener("click", function () {
+  var el = document.getElementById("body");
+  var htmlBlob = new Blob([el.innerHTML], { type: "text/html" });
+  var textBlob = new Blob([el.innerText], { type: "text/plain" });
+  var btn = this;
+  if (window.ClipboardItem) {
+    navigator.clipboard.write([new ClipboardItem({ "text/html": htmlBlob, "text/plain": textBlob })])
+      .then(function () { flash(btn, "복사되었습니다"); },
+            function () { navigator.clipboard.writeText(el.innerText).then(function () { flash(btn, "텍스트로 복사됨"); }); });
+  } else {
+    navigator.clipboard.writeText(el.innerText).then(function () { flash(btn, "텍스트로 복사됨"); });
+  }
+});
+</script>
+</body>
+</html>
